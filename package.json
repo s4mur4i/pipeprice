@@ -1,0 +1,22 @@
+{
+  "name": "pipeprice",
+  "version": "1.0.0",
+  "description": "PipePrice — Know what your CI/CD actually costs. Per-PR cost comments, badges, and dashboards.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage",
+    "build": "ncc build src/index.js -o dist",
+    "lint": "eslint src/ tests/"
+  },
+  "keywords": ["github-actions", "ci-cd", "cost-tracking", "finops", "devops"],
+  "author": "s4mur4i",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.1",
+    "jest": "^29.7.0"
+  }
+}

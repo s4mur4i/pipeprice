@@ -1,0 +1,35 @@
+{
+  "total_count": 3,
+  "jobs": [
+    {
+      "id": 1001,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-02-10T10:00:00Z",
+      "completed_at": "2026-02-10T10:03:42Z",
+      "labels": ["ubuntu-latest"],
+      "runner_name": "GitHub Actions 1"
+    },
+    {
+      "id": 1002,
+      "name": "test",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-02-10T10:04:00Z",
+      "completed_at": "2026-02-10T10:12:15Z",
+      "labels": ["ubuntu-latest"],
+      "runner_name": "GitHub Actions 2"
+    },
+    {
+      "id": 1003,
+      "name": "deploy",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-02-10T10:13:00Z",
+      "completed_at": "2026-02-10T10:15:10Z",
+      "labels": ["macos-latest"],
+      "runner_name": "GitHub Actions 3"
+    }
+  ]
+}

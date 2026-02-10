@@ -1,0 +1,40 @@
+name: 'PipePrice'
+description: 'Know what your CI/CD actually costs. Per-PR cost comments, badges, and dashboards.'
+author: 's4mur4i'
+branding:
+  icon: 'dollar-sign'
+  color: 'green'
+
+inputs:
+  github-token:
+    description: 'GitHub token for API access'
+    required: true
+    default: ${{ github.token }}
+  self-hosted-rate:
+    description: 'Cost per minute for self-hosted runners (USD)'
+    required: false
+    default: '0'
+  comment-on-pr:
+    description: 'Post/update cost comment on PRs'
+    required: false
+    default: 'true'
+  include-badge:
+    description: 'Generate badge data artifact'
+    required: false
+    default: 'false'
+  platform-fee:
+    description: 'Platform fee per minute (USD)'
+    required: false
+    default: '0.002'
+
+outputs:
+  total-cost:
+    description: 'Total workflow cost in USD'
+  total-duration:
+    description: 'Total workflow duration in seconds'
+  cost-table:
+    description: 'Markdown cost breakdown table'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
